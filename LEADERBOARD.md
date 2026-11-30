@@ -1,15 +1,15 @@
 # Liga de 100 bots — Ronda 5
 
-Actualizado: 2026-11-29 · Inicio: 2026-09-29
+Actualizado: 2026-11-30 · Inicio: 2026-09-29
 
 ## Subligas (rentabilidad desde el inicio)
 
 | Subliga | Benchmark | Aleatorio | Exceso medio estrategias | Baten al benchmark | Baten al aleatorio |
 |---|---|---|---|---|---|
-| Cripto grandes | -37,7% | -37,0% | +9,9% | 6/8 | 7/8 |
+| Cripto grandes | -37,3% | -37,0% | +9,5% | 6/8 | 7/8 |
 | Materias primas | -11,9% | -11,3% | +7,6% | 8/8 | 8/8 |
-| Memecoins | -42,2% | -36,1% | +5,6% | 4/8 | 6/8 |
-| Divisas | -1,6% | -1,5% | +1,1% | 5/8 | 6/8 |
+| Memecoins | -41,1% | -36,9% | +5,4% | 3/8 | 6/8 |
+| Divisas | -1,7% | -1,5% | +1,3% | 5/8 | 6/8 |
 | Nasdaq (20 grandes) | -5,4% | -3,7% | +0,3% | 5/8 | 5/8 |
 | Índices desarrollados | -3,9% | -4,3% | -0,4% | 1/8 | 4/8 |
 | Bonos | +1,6% | +0,8% | -0,5% | 1/8 | 1/8 |
@@ -21,74 +21,74 @@ Actualizado: 2026-11-29 · Inicio: 2026-09-29
 
 | # | Bot | Subliga | Rent. | Exceso | Sharpe | Caída máx. | Estado |
 |---|---|---|---|---|---|---|---|
-| 1 | IA (Claude) | Memecoins | +0,0% | +42,2% | — | +0,0% | vivo |
-| 2 | IA (Claude) | Cripto grandes | +0,0% | +37,7% | — | +0,0% | vivo |
-| 3 | Donchian 55/20 | Cripto grandes | -19,2% | +18,5% | -4.15 | -19,2% | vivo |
+| 1 | IA (Claude) | Memecoins | +0,0% | +41,1% | — | +0,0% | vivo |
+| 2 | IA (Claude) | Cripto grandes | +0,0% | +37,3% | — | +0,0% | vivo |
+| 3 | Donchian 55/20 | Cripto grandes | -19,2% | +18,1% | -4.12 | -19,2% | vivo |
 | 4 | RSI2 <10 | Materias primas | +1,2% | +13,1% | 0.47 | -9,7% | vivo |
 | 5 | Dual 252d | Materias primas | +0,3% | +12,2% | 0.27 | -20,6% | vivo |
-| 6 | IA (Claude) | Materias primas | +0,0% | +11,9% | — | +0,0% | vivo |
-| 7 | Bollinger 2.5σ | Emergentes | +7,8% | +11,0% | 4.33 | -2,5% | vivo |
-| 8 | Media 200d | Cripto grandes | -27,8% | +9,9% | -4.70 | -29,4% | vivo |
-| 9 | Dual 252d | Memecoins | -32,5% | +9,7% | -3.09 | -35,6% | vivo |
-| 10 | Cruce 10/50 | Materias primas | +4,1% | +9,6% | 4.95 | +0,0% | vivo |
+| 6 | Dual 252d | Memecoins | -29,1% | +11,9% | -2.57 | -35,6% | vivo |
+| 7 | IA (Claude) | Materias primas | +0,0% | +11,9% | — | +0,0% | vivo |
+| 8 | Bollinger 2.5σ | Emergentes | +7,8% | +11,0% | 4.33 | -2,5% | vivo |
+| 9 | Cruce 10/50 | Materias primas | +4,1% | +9,6% | 4.95 | +0,0% | vivo |
+| 10 | Media 200d | Cripto grandes | -27,8% | +9,5% | -4.66 | -29,4% | vivo |
 | 11 | IA (Claude) | Emergentes | +0,0% | +9,4% | — | +0,0% | vivo |
-| 12 | RSI2 <10 | Memecoins | -33,2% | +9,0% | -3.68 | -39,1% | vivo |
-| 13 | RSI2 <10 | Cripto grandes | -29,8% | +7,9% | -4.02 | -37,0% | vivo |
-| 14 | Bollinger 2.0σ | Cripto grandes | -29,8% | +7,9% | -3.98 | -33,7% | vivo |
-| 15 | Aleatorio | Emergentes | -1,8% | +7,6% | -0.65 | -8,0% | vivo |
-| 16 | Aleatorio | Memecoins | -36,1% | +6,1% | -4.43 | -36,7% | vivo |
-| 17 | Donchian 55/20 | Materias primas | -6,1% | +5,8% | -0.96 | -16,3% | vivo |
-| 18 | Bollinger 2.5σ | Sectores USA | +4,4% | +5,6% | 4.22 | -2,3% | vivo |
-| 19 | IA (Claude) | Nasdaq (20 grandes) | +0,0% | +5,4% | — | +0,0% | vivo |
+| 12 | Bollinger 2.0σ | Cripto grandes | -29,3% | +7,9% | -3.87 | -33,7% | vivo |
+| 13 | RSI2 <10 | Memecoins | -33,2% | +7,9% | -3.64 | -39,1% | vivo |
+| 14 | Aleatorio | Emergentes | -1,8% | +7,6% | -0.65 | -8,0% | vivo |
+| 15 | RSI2 <10 | Cripto grandes | -29,8% | +7,5% | -3.98 | -37,0% | vivo |
+| 16 | Donchian 55/20 | Materias primas | -6,1% | +5,8% | -0.96 | -16,3% | vivo |
+| 17 | Bollinger 2.5σ | Sectores USA | +4,4% | +5,6% | 4.22 | -2,3% | vivo |
+| 18 | IA (Claude) | Nasdaq (20 grandes) | +0,0% | +5,4% | — | +0,0% | vivo |
+| 19 | Aleatorio | Memecoins | -36,9% | +4,1% | -4.53 | -36,9% | vivo |
 | 20 | Tendencia 63d | Materias primas | -1,5% | +4,0% | -0.72 | -6,7% | vivo |
 | 21 | IA (Claude) | Índices desarrollados | +0,0% | +3,9% | — | +0,0% | vivo |
 | 22 | Cruce 50/200 | Materias primas | -8,0% | +3,8% | -3.05 | -12,2% | vivo |
-| 23 | Cruce 50/200 | Divisas | +1,2% | +2,8% | 1.39 | -1,4% | vivo |
-| 24 | Momentum 126d top3 | Divisas | +1,0% | +2,7% | 1.27 | -1,4% | vivo |
+| 23 | Cruce 50/200 | Divisas | +1,3% | +3,1% | 1.59 | -1,4% | vivo |
+| 24 | Momentum 126d top3 | Divisas | +1,1% | +2,9% | 1.41 | -1,4% | vivo |
 | 25 | Bollinger 2.0σ | Nasdaq (20 grandes) | -3,0% | +2,5% | -0.21 | -15,7% | vivo |
 | 26 | Cruce 10/50 | Nasdaq (20 grandes) | -2,1% | +2,1% | -1.37 | -8,1% | vivo |
-| 27 | Aleatorio | Nasdaq (20 grandes) | -3,7% | +1,7% | -0.63 | -10,6% | vivo |
-| 28 | IA (Claude) | Divisas | +0,0% | +1,6% | — | +0,0% | vivo |
-| 29 | RSI2 <5 | Divisas | +0,5% | +1,6% | 8.61 | -0,0% | vivo |
+| 27 | RSI2 <5 | Divisas | +0,7% | +1,8% | 9.66 | -0,0% | vivo |
+| 28 | IA (Claude) | Divisas | +0,0% | +1,7% | — | +0,0% | vivo |
+| 29 | Aleatorio | Nasdaq (20 grandes) | -3,7% | +1,7% | -0.63 | -10,6% | vivo |
 | 30 | Momentum 63d top2 | IBEX 35 | -0,0% | +1,4% | 0.14 | -7,5% | vivo |
-| 31 | Aleatorio | IBEX 35 | +3,1% | +1,1% | 1.94 | -2,4% | vivo |
-| 32 | RSI2 <10 | Divisas | -0,6% | +1,0% | -0.99 | -1,2% | vivo |
+| 31 | RSI2 <10 | Divisas | -0,5% | +1,3% | -0.73 | -1,2% | vivo |
+| 32 | Aleatorio | IBEX 35 | +3,1% | +1,1% | 1.94 | -2,4% | vivo |
 | 33 | Cruce 10/50 | IBEX 35 | -0,5% | +0,9% | -0.47 | -5,1% | vivo |
 | 34 | Dual 252d | Emergentes | -2,4% | +0,9% | -0.27 | -16,6% | vivo |
 | 35 | Donchian 55/20 | Nasdaq (20 grandes) | -4,7% | +0,8% | -1.25 | -9,9% | vivo |
-| 36 | Aleatorio | Cripto grandes | -37,0% | +0,7% | -5.38 | -40,0% | vivo |
-| 37 | Aleatorio | Materias primas | -11,3% | +0,6% | -2.84 | -13,7% | vivo |
-| 38 | Donchian 55/20 | Memecoins | -41,7% | +0,5% | -3.90 | -43,2% | vivo |
-| 39 | Cruce 10/50 | Sectores USA | -0,8% | +0,4% | -0.91 | -5,3% | vivo |
-| 40 | Bollinger 2.0σ | Bonos | +1,9% | +0,3% | 3.86 | -0,5% | vivo |
+| 36 | Aleatorio | Materias primas | -11,3% | +0,6% | -2.84 | -13,7% | vivo |
+| 37 | Cruce 10/50 | Sectores USA | -0,8% | +0,4% | -0.91 | -5,3% | vivo |
+| 38 | Aleatorio | Cripto grandes | -37,0% | +0,3% | -5.33 | -40,0% | vivo |
+| 39 | Bollinger 2.0σ | Bonos | +1,9% | +0,3% | 3.86 | -0,5% | vivo |
+| 40 | Aleatorio | Divisas | -1,5% | +0,3% | -2.72 | -2,4% | vivo |
 | 41 | Media 200d | Materias primas | +2,1% | +0,2% | — | -0,1% | vivo |
-| 42 | Aleatorio | Divisas | -1,5% | +0,1% | -2.76 | -2,4% | vivo |
+| 42 | Cruce 50/200 | Cripto grandes | -37,1% | +0,2% | -4.93 | -41,7% | vivo |
 | 43 | Donchian 20/10 | Nasdaq (20 grandes) | -4,1% | +0,1% | -4.60 | -5,9% | vivo |
-| 44 | Cruce 50/200 | Cripto grandes | -37,6% | +0,1% | -5.08 | -41,7% | vivo |
-| 45 | Benchmark | Memecoins | -42,2% | +0,0% | -4.38 | -46,0% | vivo |
-| 46 | Benchmark | Cripto grandes | -37,7% | +0,0% | -5.03 | -41,2% | vivo |
-| 47 | Benchmark | Nasdaq (20 grandes) | -5,4% | +0,0% | -1.05 | -13,5% | vivo |
-| 48 | Benchmark | Sectores USA | +3,4% | +0,0% | 1.38 | -6,7% | vivo |
-| 49 | Benchmark | IBEX 35 | +2,0% | +0,0% | 0.84 | -5,5% | vivo |
-| 50 | Benchmark | Índices desarrollados | -3,9% | +0,0% | -1.12 | -9,6% | vivo |
-| 51 | Benchmark | Emergentes | -9,4% | +0,0% | -2.17 | -16,7% | vivo |
-| 52 | Benchmark | Divisas | -1,6% | +0,0% | -3.87 | -1,8% | vivo |
-| 53 | Benchmark | Materias primas | -11,9% | +0,0% | -6.07 | -14,6% | vivo |
-| 54 | Benchmark | Bonos | +1,6% | +0,0% | 2.18 | -1,5% | vivo |
-| 55 | Bollinger 2.0σ | Divisas | -1,7% | -0,0% | -2.60 | -2,3% | vivo |
-| 56 | Momentum 126d top2 | Bonos | +0,1% | -0,0% | — | -0,0% | vivo |
-| 57 | Dual 126d | Bonos | -0,1% | -0,1% | -0.38 | -0,9% | vivo |
-| 58 | RSI2 <5 | Bonos | +0,0% | -0,1% | — | +0,0% | vivo |
-| 59 | Tendencia 252d | Divisas | -1,8% | -0,2% | -3.60 | -2,1% | vivo |
+| 44 | Benchmark | Memecoins | -41,1% | +0,0% | -4.15 | -46,0% | vivo |
+| 45 | Benchmark | Cripto grandes | -37,3% | +0,0% | -4.91 | -41,2% | vivo |
+| 46 | Benchmark | Nasdaq (20 grandes) | -5,4% | +0,0% | -1.05 | -13,5% | vivo |
+| 47 | Benchmark | Sectores USA | +3,4% | +0,0% | 1.38 | -6,7% | vivo |
+| 48 | Benchmark | IBEX 35 | +2,0% | +0,0% | 0.84 | -5,5% | vivo |
+| 49 | Benchmark | Índices desarrollados | -3,9% | +0,0% | -1.12 | -9,6% | vivo |
+| 50 | Benchmark | Emergentes | -9,4% | +0,0% | -2.17 | -16,7% | vivo |
+| 51 | Benchmark | Divisas | -1,7% | +0,0% | -4.05 | -1,8% | vivo |
+| 52 | Benchmark | Materias primas | -11,9% | +0,0% | -6.07 | -14,6% | vivo |
+| 53 | Benchmark | Bonos | +1,6% | +0,0% | 2.18 | -1,5% | vivo |
+| 54 | Tendencia 252d | Divisas | -1,8% | -0,0% | -3.42 | -2,1% | vivo |
+| 55 | Momentum 126d top2 | Bonos | +0,1% | -0,0% | — | -0,0% | vivo |
+| 56 | Dual 126d | Bonos | -0,1% | -0,1% | -0.38 | -0,9% | vivo |
+| 57 | RSI2 <5 | Bonos | +0,0% | -0,1% | — | +0,0% | vivo |
+| 58 | Bollinger 2.0σ | Divisas | -1,9% | -0,1% | -2.86 | -2,3% | vivo |
+| 59 | Momentum 252d top3 | Divisas | -1,3% | -0,2% | -9.55 | -1,6% | vivo |
 | 60 | RSI2 <10 | IBEX 35 | +1,7% | -0,3% | 0.50 | -10,2% | vivo |
-| 61 | Momentum 252d top3 | Divisas | -1,4% | -0,3% | -10.12 | -1,6% | vivo |
-| 62 | Aleatorio | Índices desarrollados | -4,3% | -0,4% | -1.21 | -9,3% | vivo |
-| 63 | Cruce 50/200 | Índices desarrollados | -4,4% | -0,4% | -1.20 | -9,9% | vivo |
-| 64 | Tendencia 252d | Índices desarrollados | -4,4% | -0,4% | -1.24 | -9,7% | vivo |
-| 65 | Media 150d | Bonos | -0,5% | -0,5% | -2.81 | -0,6% | vivo |
-| 66 | Cruce 50/200 | IBEX 35 | +1,5% | -0,6% | 0.60 | -5,5% | vivo |
-| 67 | Donchian 55/20 | Índices desarrollados | -4,5% | -0,6% | -3.64 | -5,3% | vivo |
-| 68 | Donchian 20/10 | Índices desarrollados | -4,3% | -0,6% | -10.35 | -4,3% | vivo |
+| 61 | Aleatorio | Índices desarrollados | -4,3% | -0,4% | -1.21 | -9,3% | vivo |
+| 62 | Cruce 50/200 | Índices desarrollados | -4,4% | -0,4% | -1.20 | -9,9% | vivo |
+| 63 | Tendencia 252d | Índices desarrollados | -4,4% | -0,4% | -1.24 | -9,7% | vivo |
+| 64 | Media 150d | Bonos | -0,5% | -0,5% | -2.81 | -0,6% | vivo |
+| 65 | Cruce 50/200 | IBEX 35 | +1,5% | -0,6% | 0.60 | -5,5% | vivo |
+| 66 | Donchian 55/20 | Índices desarrollados | -4,5% | -0,6% | -3.64 | -5,3% | vivo |
+| 67 | Donchian 20/10 | Índices desarrollados | -4,3% | -0,6% | -10.35 | -4,3% | vivo |
+| 68 | Donchian 55/20 | Memecoins | -41,7% | -0,7% | -3.87 | -43,2% | vivo |
 | 69 | Aleatorio | Bonos | +0,8% | -0,8% | 1.22 | -1,5% | vivo |
 | 70 | Media 200d | Sectores USA | +2,4% | -0,9% | 1.12 | -7,3% | vivo |
 | 71 | Dual 126d | Índices desarrollados | -4,6% | -0,9% | -4.44 | -8,2% | vivo |
@@ -96,29 +96,29 @@ Actualizado: 2026-11-29 · Inicio: 2026-09-29
 | 73 | Momentum 126d top3 | Bonos | +0,6% | -1,0% | 1.31 | -0,7% | vivo |
 | 74 | Dual 252d | Bonos | +0,6% | -1,0% | 1.80 | -0,7% | vivo |
 | 75 | Donchian 55/20 | IBEX 35 | +0,0% | -1,1% | — | +0,0% | vivo |
-| 76 | Tendencia 63d | Cripto grandes | -19,0% | -1,3% | -5.69 | -20,3% | vivo |
-| 77 | Momentum 63d top2 | Memecoins | +0,0% | -1,5% | — | +0,0% | vivo |
-| 78 | Bollinger 2.5σ | Memecoins | +0,0% | -1,5% | — | +0,0% | vivo |
-| 79 | Media 200d | Bonos | +0,1% | -1,5% | 0.26 | -1,1% | vivo |
-| 80 | Bollinger 2.5σ | Cripto grandes | +0,0% | -1,6% | — | +0,0% | vivo |
-| 81 | Media 200d | Nasdaq (20 grandes) | +0,0% | -1,9% | — | -1,2% | vivo |
-| 82 | RSI2 <5 | Índices desarrollados | +0,0% | -1,9% | — | +0,0% | vivo |
-| 83 | RSI2 <10 | Índices desarrollados | +0,0% | -1,9% | — | +0,0% | vivo |
-| 84 | Bollinger 2.5σ | Nasdaq (20 grandes) | +0,0% | -1,9% | — | +0,0% | vivo |
-| 85 | Cruce 10/50 | Emergentes | +1,2% | -2,0% | — | -0,2% | vivo |
-| 86 | IA (Claude) | IBEX 35 | +0,0% | -2,0% | — | +0,0% | vivo |
-| 87 | Bollinger 2.0σ | IBEX 35 | -1,3% | -2,4% | — | -2,8% | vivo |
-| 88 | Media 200d | IBEX 35 | -0,9% | -2,9% | -0.22 | -5,4% | vivo |
-| 89 | Momentum 63d top2 | Emergentes | +0,1% | -3,2% | — | -0,8% | vivo |
-| 90 | IA (Claude) | Sectores USA | +0,0% | -3,4% | — | +0,0% | vivo |
-| 91 | Cruce 50/200 | Memecoins | -46,4% | -4,2% | -4.88 | -48,9% | vivo |
+| 76 | Media 200d | Bonos | +0,1% | -1,5% | 0.26 | -1,1% | vivo |
+| 77 | Tendencia 63d | Cripto grandes | -19,0% | -1,9% | -5.53 | -20,3% | vivo |
+| 78 | Media 200d | Nasdaq (20 grandes) | +0,0% | -1,9% | — | -1,2% | vivo |
+| 79 | RSI2 <5 | Índices desarrollados | +0,0% | -1,9% | — | +0,0% | vivo |
+| 80 | RSI2 <10 | Índices desarrollados | +0,0% | -1,9% | — | +0,0% | vivo |
+| 81 | Bollinger 2.5σ | Nasdaq (20 grandes) | +0,0% | -1,9% | — | +0,0% | vivo |
+| 82 | Cruce 10/50 | Emergentes | +1,2% | -2,0% | — | -0,2% | vivo |
+| 83 | IA (Claude) | IBEX 35 | +0,0% | -2,0% | — | +0,0% | vivo |
+| 84 | Bollinger 2.5σ | Cripto grandes | +0,0% | -2,3% | — | +0,0% | vivo |
+| 85 | Bollinger 2.0σ | IBEX 35 | -1,3% | -2,4% | — | -2,8% | vivo |
+| 86 | Cruce 50/200 | Memecoins | -43,7% | -2,7% | -4.32 | -48,9% | vivo |
+| 87 | Media 200d | IBEX 35 | -0,9% | -2,9% | -0.22 | -5,4% | vivo |
+| 88 | Momentum 63d top2 | Emergentes | +0,1% | -3,2% | — | -0,8% | vivo |
+| 89 | IA (Claude) | Sectores USA | +0,0% | -3,4% | — | +0,0% | vivo |
+| 90 | Momentum 63d top2 | Memecoins | +0,0% | -3,5% | — | +0,0% | vivo |
+| 91 | Bollinger 2.5σ | Memecoins | +0,0% | -3,5% | — | +0,0% | vivo |
 | 92 | Tendencia 252d | Nasdaq (20 grandes) | -10,4% | -5,0% | -1.58 | -18,1% | vivo |
 | 93 | Bollinger 2.0σ | Sectores USA | -2,6% | -5,9% | -0.48 | -13,2% | vivo |
 | 94 | RSI2 <10 | Emergentes | -15,4% | -6,0% | -1.88 | -24,4% | vivo |
 | 95 | Tendencia 252d | Emergentes | -16,2% | -6,8% | -2.49 | -25,1% | vivo |
-| 96 | Donchian 55/20 | Sectores USA | -4,3% | -7,6% | -1.60 | -8,9% | vivo |
-| 97 | Momentum 126d top3 | Sectores USA | -5,3% | -8,7% | -1.54 | -12,2% | vivo |
-| 98 | Tendencia 126d | Memecoins | -33,9% | -9,2% | -8.96 | -34,6% | vivo |
+| 96 | Tendencia 126d | Memecoins | -30,5% | -7,4% | -7.13 | -34,6% | vivo |
+| 97 | Donchian 55/20 | Sectores USA | -4,3% | -7,6% | -1.60 | -8,9% | vivo |
+| 98 | Momentum 126d top3 | Sectores USA | -5,3% | -8,7% | -1.54 | -12,2% | vivo |
 | 99 | Donchian 55/20 | Emergentes | -19,5% | -10,1% | -2.27 | -22,5% | vivo |
 | 100 | Aleatorio | Sectores USA | -8,1% | -11,4% | -2.14 | -16,9% | vivo |
 
@@ -128,33 +128,33 @@ Actualizado: 2026-11-29 · Inicio: 2026-09-29
 
 | Activo | 1d | 5d | 20d | vs media 200 |
 |---|---|---|---|---|
-| DOGE | -2,2% | -0,4% | -19,1% | -30,2% |
-| PEPE | -4,5% | -5,6% | -33,8% | -4,0% |
-| SHIB | -3,3% | -3,5% | -19,7% | -27,4% |
-| BONK | -3,7% | -7,6% | -24,5% | -42,2% |
-| WIF | -3,9% | +5,8% | -14,3% | -23,8% |
-| BRETT | -3,3% | -6,5% | -18,8% | -42,3% |
-| FLOKI | -2,7% | -4,8% | -23,7% | -33,5% |
-| PENGU | -3,3% | -5,2% | -31,5% | -40,6% |
-| FARTCOIN | -3,1% | -7,7% | -32,4% | -46,7% |
-| SPX | -2,0% | -5,6% | -22,6% | -29,3% |
-| MOG | -4,1% | -1,6% | -13,5% | -25,6% |
-| POPCAT | -5,3% | +2,2% | -22,9% | -41,8% |
+| DOGE | +2,1% | +5,6% | -17,0% | -28,5% |
+| PEPE | +5,0% | +3,2% | -31,9% | +1,0% |
+| SHIB | +1,7% | +2,8% | -18,5% | -26,0% |
+| BONK | +0,0% | -0,5% | -26,3% | -41,8% |
+| WIF | +2,6% | +14,6% | -12,2% | -21,6% |
+| BRETT | +1,7% | -0,5% | -18,8% | -40,8% |
+| FLOKI | +1,4% | +0,5% | -22,7% | -32,3% |
+| PENGU | +1,8% | +3,3% | -31,2% | -39,3% |
+| FARTCOIN | +2,3% | +0,3% | -32,7% | -45,2% |
+| SPX | +0,5% | +0,3% | -23,1% | -28,7% |
+| MOG | +1,6% | +4,0% | -10,6% | -24,1% |
+| POPCAT | +2,3% | +10,5% | -20,8% | -40,1% |
 
 ### Cripto grandes (id: cripto) · IA: efectivo
 
 | Activo | 1d | 5d | 20d | vs media 200 |
 |---|---|---|---|---|
-| BTC | -1,1% | -1,8% | -20,9% | -17,2% |
-| ETH | -1,2% | -3,2% | -23,1% | -21,6% |
-| SOL | -1,6% | -1,5% | -19,6% | -19,3% |
-| BNB | -0,8% | -0,3% | -19,9% | -15,4% |
-| XRP | -1,4% | -1,7% | -15,6% | -23,4% |
-| ADA | -2,3% | -2,9% | -18,6% | -26,6% |
-| AVAX | -2,6% | -5,3% | -19,8% | -18,3% |
-| LINK | -1,5% | -0,1% | -13,8% | -9,0% |
-| DOT | -3,8% | -7,6% | -26,7% | -34,0% |
-| LTC | -2,1% | +4,5% | -13,8% | -13,8% |
+| BTC | +1,6% | +1,9% | -19,0% | -15,7% |
+| ETH | +1,4% | +0,6% | -21,0% | -20,4% |
+| SOL | +1,8% | +4,3% | -16,3% | -17,7% |
+| BNB | +1,2% | +3,0% | -19,0% | -14,3% |
+| XRP | +0,6% | +2,7% | -13,5% | -22,8% |
+| ADA | +0,0% | +1,2% | -18,5% | -26,3% |
+| AVAX | -0,2% | -1,1% | -24,6% | -18,2% |
+| LINK | +0,8% | +4,6% | -13,2% | -8,3% |
+| DOT | -0,6% | -2,6% | -25,4% | -34,1% |
+| LTC | -0,4% | +7,9% | -14,8% | -14,0% |
 
 ### Nasdaq (20 grandes) (id: nasdaq) · IA: efectivo
 
@@ -248,15 +248,15 @@ Actualizado: 2026-11-29 · Inicio: 2026-09-29
 
 | Activo | 1d | 5d | 20d | vs media 200 |
 |---|---|---|---|---|
-| EUR/USD | +0,0% | +0,0% | -1,9% | -4,5% |
-| GBP/USD | -0,1% | +0,0% | -2,1% | -2,2% |
-| USD/JPY | +0,1% | +0,4% | +1,2% | +0,3% |
-| USD/CHF | +0,1% | -0,6% | +1,3% | +3,8% |
-| AUD/USD | +0,2% | +0,1% | -5,4% | -5,4% |
-| USD/CAD | +0,0% | -0,6% | +2,0% | +2,2% |
-| NZD/USD | -0,1% | -0,2% | -2,9% | -5,5% |
-| EUR/GBP | +0,0% | -0,1% | +0,1% | -2,4% |
-| EUR/JPY | -0,2% | +0,0% | -0,9% | -4,4% |
+| EUR/USD | -0,5% | -0,5% | -2,1% | -4,9% |
+| GBP/USD | -0,2% | -0,1% | -2,3% | -2,3% |
+| USD/JPY | +0,2% | +0,4% | +1,2% | +0,3% |
+| USD/CHF | +0,4% | -0,4% | +1,6% | +4,1% |
+| AUD/USD | +0,1% | +0,0% | -5,5% | -5,5% |
+| USD/CAD | +0,1% | -0,5% | +2,1% | +2,3% |
+| NZD/USD | -0,2% | -0,3% | -3,0% | -5,6% |
+| EUR/GBP | -0,3% | -0,4% | +0,1% | -2,7% |
+| EUR/JPY | -0,3% | -0,1% | -1,0% | -4,6% |
 
 ### Materias primas (id: materias) · IA: efectivo
 
